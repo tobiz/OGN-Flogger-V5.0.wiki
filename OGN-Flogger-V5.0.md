@@ -1,0 +1,1 @@
+https://github.com/tobiz/OGN-Flogger-V2.2.wiki.git
